@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generative UI Chat - MCP + LangChain</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>💬 Generative UI Chat</h1>
+        <p class="subtitle">MCP + LangChain + Claude</p>
+      </header>
+
+      <div id="chat-container">
+        <div id="chat-output">
+          <div class="message system-message">
+            <strong>מערכת:</strong> שלום! אני Claude, מוכן לעזור לך. נסה לבקש ממני ליצור טופס או להפעיל כלים.
+          </div>
+        </div>
+
+        <div id="adaptive-form"></div>
+
+        <div class="input-container">
+          <input
+            id="chat-input"
+            type="text"
+            placeholder="כתוב בקשה... (לדוגמה: 'צור עבורי טופס להרשמה')"
+            autocomplete="off"
+          />
+          <button id="send-btn">שלח</button>
+        </div>
+      </div>
+
+      <footer>
+        <p>
+          נבנה עם ❤️ באמצעות
+          <a href="https://www.anthropic.com" target="_blank">Claude</a> +
+          <a href="https://js.langchain.com" target="_blank">LangChain</a>
+        </p>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
