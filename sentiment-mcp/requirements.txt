@@ -1,0 +1,45 @@
+# Sentiment Analysis MCP Server - Dependencies
+#
+# Educational Note:
+# This file lists all Python packages required to run the MCP server.
+# Install with: pip install -r requirements.txt
+#
+# We use specific version ranges to ensure compatibility while allowing
+# for security updates and bug fixes.
+
+# MCP SDK - Model Context Protocol implementation
+# The main library for building MCP servers and clients
+mcp>=1.0.0
+
+# HTTP Requests - For calling Hugging Face API
+# Industry-standard library for making HTTP requests
+requests>=2.31.0
+
+# Environment Variables - For secure API token management
+# Loads environment variables from .env file
+python-dotenv>=1.0.0
+
+# Optional but recommended for production:
+# ============================================
+
+# Type checking (development)
+# mypy>=1.0.0
+
+# Code formatting (development)
+# black>=23.0.0
+
+# Linting (development)
+# pylint>=3.0.0
+# ruff>=0.1.0
+
+# Testing (development)
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+
+# Educational Note:
+# ----------------
+# Production deployments should consider:
+# 1. Pinning exact versions (e.g., requests==2.31.0 instead of >=2.31.0)
+# 2. Using a virtual environment (venv or conda)
+# 3. Regular security updates (pip-audit, safety)
+# 4. Lock files (pip-compile, poetry.lock) for reproducible builds
