@@ -18,6 +18,10 @@ app.use(express.static(path.join(__dirname, "../ui")));
 import chatRoute from "./routes/chat.js";
 app.use("/chat", chatRoute);
 
+// Import and use subtitles route
+import subtitlesRoute from "./routes/subtitles.js";
+app.use("/subtitles", subtitlesRoute);
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
